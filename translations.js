@@ -9,11 +9,7 @@ const translations = {
             "about": "About",
             "contact": "Contact"
         },
-        "home": {
-            "label": "ARTIST STATEMENT",
-            "title": "",
-            "statement": "Comfort becomes habit. Habit becomes dependency. My work examines how everyday choices gradually develop into systems of dependence. Through performance and installation, I question the relationship between comfort, control and responsibility."
-        },
+       
         "about": {
             "heading": "Artist Statement",
             "paragraphs": [
@@ -33,6 +29,24 @@ const translations = {
         "openMenu": "Open navigation menu",
         "closeMenu": "Close navigation menu",
         "projects": {
+            "radoslobadja": {
+    "title": "Rad oslobadja",
+    "type": "",
+    "description": []
+},
+            "tarocco": {
+    "title": "Tarocco",
+    "type": "Jewelry / Conceptual work",
+    "description": [
+        "Jewelry made from Tarocco blood oranges grown in the volcanic soil surrounding Mount Etna in Sicily, preserved in epoxy resin.",
+
+        "Throughout history, oranges have symbolized life, energy, wealth, fertility and love. In Francis Ford Coppola's film The Godfather, however, they acquire an opposing meaning, becoming a symbol of death and impending tragedy. This transformation raises questions about how symbols and values change over time.",
+
+        "The photographs reference two characters from The Godfather: Connie Corleone and Johnny Fontane. Both appear at the family wedding dressed in white, suggesting purity and innocence. Although they are not directly involved in the family's criminal activities, their deliberate distance from the truth makes them indirectly complicit.",
+
+        "The Tarocco jewelry represents the weight of belonging to a family: the burden of loyalty, responsibility and silent complicity."
+    ]
+},
             "paintedgray": {
                 "title": "Painted Gray",
                 "type": "Photobook",
@@ -45,25 +59,7 @@ const translations = {
                     "Ice, brush, plectrum. Variable dimensions."
                 ]
             },
-            "hangover": {
-                "title": "Hangover",
-                "type": "Performance concept",
-                "description": [
-                    "Performance model. Five people in a space, rope.",
-                    "Three ropes are stretched across the gallery space, each one metre apart, starting from the back wall. Their length depends on the distance between the walls.",
-                    "Five people hang from the ropes in a 2–1–2 formation, wearing layers of old, torn clothing soaked in alcohol.",
-                    "The performance continues until the performers are exhausted. When a performer can no longer endure it, they remove excess clothing, drop it on the floor or hang it on the rope, and leave the room. The performance ends when the last performer leaves."
-                ]
-            },
-            "overhang": {
-                "title": "Overhang",
-                "type": "Installation concept",
-                "description": [
-                    "Model for a spatial installation. Rope, old clothing.",
-                    "Three ropes are stretched across the gallery space, each one metre apart, starting from the back wall. Their length depends on the distance between the walls.",
-                    "Old, worn and torn clothes soaked in alcohol are scattered across the floor or hung on the ropes. The installation remains as a trace of the preceding performance, but it can also be presented independently."
-                ]
-            },
+           
             "overscroll": {
                 "title": "Overscroll",
                 "type": "Performance",
@@ -104,11 +100,7 @@ const translations = {
             "about": "O umjetniku",
             "contact": "Kontakt"
         },
-        "home": {
-            "label": "IZJAVA UMJETNIKA",
-            "title": "",
-            "statement": "Komfor postaje navika. Navika postaje zavisnost. Moj rad ispituje kako se svakodnevni izbori postepeno pretvaraju u sisteme zavisnosti. Kroz performans i instalaciju preispitujem odnos između komfora, kontrole i odgovornosti."
-        },
+       
         "about": {
             "heading": "Izjava umjetnika",
             "paragraphs": [
@@ -128,6 +120,24 @@ const translations = {
         "openMenu": "Otvori navigaciju",
         "closeMenu": "Zatvori navigaciju",
         "projects": {
+            "radoslobadja": {
+    "title": "Rad oslobadja",
+    "type": "",
+    "description": []
+},
+            "tarocco": {
+    "title": "Tarocco",
+    "type": "Nakit / Konceptualni rad",
+    "description": [
+        "Tarocco je nakit izrađen od krvavih narandži koje rastu na vulkanskom tlu Etne na Siciliji, sačuvanih u epoksidnoj smoli.",
+
+        "Kroz istoriju narandže su simbolizovale život, energiju, bogatstvo, plodnost i ljubav. Međutim, u filmu Kum (The Godfather) Francisa Forda Coppole one dobijaju suprotno značenje i postaju simbol smrti i nadolazeće tragedije. Ova promjena otvara pitanje kako se simboli i vrijednosti mijenjaju kroz vrijeme.",
+
+        "Fotografije se referišu na dva lika iz filma Kum: Connie Corleone i Johnnyja Fontanea. Oboje se pojavljuju na porodičnom vjenčanju odjeveni u bijelo, što simbolizuje čistoću i nevinost. Iako nisu direktno uključeni u kriminalne aktivnosti porodice, svjesnim ignorisanjem istine postaju posredni saučesnici.",
+
+        "Nakit Tarocco predstavlja težinu pripadnosti porodici, teret odanosti, odgovornosti i prećutnog saučesništva."
+    ]
+},
             "paintedgray": {
                 "title": "Painted Gray",
                 "type": "Fotoknjiga",
@@ -140,25 +150,7 @@ const translations = {
                     "Led, četkica, trzalica. Promenljive dimenzije."
                 ]
             },
-            "hangover": {
-                "title": "Hangover",
-                "type": "Koncept performansa",
-                "description": [
-                    "Maketa za performans. 5 ljudi u prostoru, kanap.",
-                    "U galerijski prostor su zategnuta tri kanapa, međusobno razmaknuta po 1 metar, od pozadinskog zida. Dužina kanapa zavisi od razmaka između zidova.",
-                    "Petoro ljudi stoji okačeno na kanape u formaciji 2 - 1 - 2 sa puno stare, pocepane odeće na sebi koja je natopljena alkoholom.",
-                    "Performans traje do iznemoglosti performera koji kada više ne može da izdrži skida višak odeće sa sebe, baca na pod ili okači na kanap i napušta prostoriju. Kraj performansa je kada i poslednji performer napusti prostoriju."
-                ]
-            },
-            "overhang": {
-                "title": "Overhang",
-                "type": "Koncept instalacije",
-                "description": [
-                    "Maketa za prostornu instalaciju. Kanap, stara odeća.",
-                    "U galerijski prostor su zategnuta tri kanapa, međusobno razmaknuta po 1 metar, od pozadinskog zida. Dužina kanapa zavisi od razmaka između zidova.",
-                    "Stara, iznošena, iscepana odeća natopljena alkoholom pobacana po podu ili okačena na kanap. Prostorna instalacija koja je ostatak od prethodnog performansa, ali može biti i postavljena samostalno bez performansa pre toga."
-                ]
-            },
+           
             "overscroll": {
                 "title": "Overscroll",
                 "type": "Performans",
@@ -199,11 +191,7 @@ const translations = {
             "about": "O umetniku",
             "contact": "Kontakt"
         },
-        "home": {
-            "label": "IZJAVA UMETNIKA",
-            "title": "",
-            "statement": "Udobje postane navada. Navada postane odvisnost. Moje delo raziskuje, kako se vsakdanje odločitve postopoma razvijejo v sisteme odvisnosti. S performansom in instalacijo preizprašujem odnos med udobjem, nadzorom in odgovornostjo."
-        },
+       
         "about": {
             "heading": "Izjava umetnika",
             "paragraphs": [
@@ -223,6 +211,24 @@ const translations = {
         "openMenu": "Odpri navigacijo",
         "closeMenu": "Zapri navigacijo",
         "projects": {
+            "radoslobadja": {
+    "title": "Rad oslobadja",
+    "type": "",
+    "description": []
+},
+            "tarocco": {
+    "title": "Tarocco",
+    "type": "Nakit / Konceptualno delo",
+    "description": [
+        "Tarocco je nakit citrusnega izvora, ustvarjen iz krvavih pomaranč, ki uspevajo na vulkanskih tleh Etne in so ovekovečene v epoksidni smoli.",
+
+        "Skozi zgodovino so pomaranče simbolizirale življenje, energijo, bogastvo, plodnost in ljubezen. V filmu Boter (The Godfather) Francisa Forda Coppole pa dobijo nasproten pomen in postanejo simbol smrti ter prihajajoče tragedije. Ta preobrazba odpira vprašanje, kako se simboli in vrednote skozi čas spreminjajo.",
+
+        "Fotografije se navezujejo na dva lika iz filma Boter: Connie Corleone in Johnnyja Fontana. Oba se na družinski poroki pojavita oblečena v belo, kar simbolizira čistost in nedolžnost. Čeprav nista neposredno vpletena v kriminalne dejavnosti družine, zaradi zavestnega odmikanja od resnice postaneta posredna soudeleženca.",
+
+        "Nakit Tarocco simbolizira težo pripadnosti družini, breme zvestobe, odgovornosti in tihe sokrivde."
+    ]
+},
 
             "paintedgray": {
                 "title": "Painted Gray",
@@ -236,25 +242,7 @@ const translations = {
                     "Led, čopič, trzalica. Spremenljive dimenzije."
                 ]
             },
-            "hangover": {
-                "title": "Hangover",
-                "type": "Koncept performansa",
-                "description": [
-                    "Maketa za performans. Pet ljudi v prostoru, vrv.",
-                    "V galerijskem prostoru so napete tri vrvi, med seboj oddaljene po en meter, od zadnje stene. Dolžina vrvi je odvisna od razdalje med stenama.",
-                    "Pet ljudi visi na vrveh v postavitvi 2–1–2. Na sebi imajo veliko starega, raztrganega oblačila, prepojenega z alkoholom.",
-                    "Performans traja do izčrpanosti nastopajočih. Ko posameznik ne zmore več, sleče odvečna oblačila, jih odvrže na tla ali obesi na vrv in zapusti prostor. Performans se konča, ko prostor zapusti zadnji nastopajoči."
-                ]
-            },
-            "overhang": {
-                "title": "Overhang",
-                "type": "Koncept instalacije",
-                "description": [
-                    "Maketa za prostorsko instalacijo. Vrv, stara oblačila.",
-                    "V galerijskem prostoru so napete tri vrvi, med seboj oddaljene po en meter, od zadnje stene. Dolžina vrvi je odvisna od razdalje med stenama.",
-                    "Stara, ponošena in raztrgana oblačila, prepojena z alkoholom, ležijo na tleh ali visijo na vrveh. Instalacija je ostanek predhodnega performansa, lahko pa je postavljena tudi samostojno."
-                ]
-            },
+           
             "overscroll": {
                 "title": "Overscroll",
                 "type": "Performans",

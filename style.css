@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
   --background: #f2f2f2;
@@ -113,48 +112,7 @@ h3,
   padding: 35px 30px 100px;
 }
 
-/* Home */
-.home-section {
-  min-height: 75vh;
-  display: flex;
-  align-items: center;
-  margin-bottom: 65px;
-}
 
-.home-intro {
-  max-width: 850px;
-  padding: 80px 0;
-}
-
-.home-label {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 12px;
-  letter-spacing: 2px;
-  color: var(--muted);
-  margin-bottom: 35px;
-}
-
-.home-title {
-  font-size: clamp(36px, 5vw, 72px);
-  font-weight: 500;
-  line-height: 1.1;
-  letter-spacing: -2px;
-  margin: 0;
-}
-
-.home-title:empty {
-  display: none;
-}
-
-.home-title:not(:empty) {
-  margin-bottom: 45px;
-}
-
-.home-statement {
-  font-size: clamp(20px, 2.5vw, 32px);
-  line-height: 1.55;
-  max-width: 800px;
-}
 
 /* Portfolio */
 .portfolio-section {
@@ -414,9 +372,7 @@ h3,
     padding: 115px 35px 80px;
   }
 
-  .home-section {
-    min-height: 60vh;
-  }
+ 
 
   .project img {
     height: 300px;
@@ -490,26 +446,8 @@ h3,
     padding: 105px 20px 65px;
   }
 
-  .home-section {
-    min-height: auto;
-    margin-bottom: 60px;
-  }
 
-  .home-intro {
-    padding: 50px 0 65px;
-  }
-
-  .home-label {
-    margin-bottom: 24px;
-    font-size: 11px;
-  }
-
-  .home-statement {
-    font-size: clamp(19px, 5vw, 23px);
-    line-height: 1.55;
-  }
-
-  .portfolio-section {
+.portfolio-section {
     margin-bottom: 90px;
   }
 
@@ -868,3 +806,33 @@ h3,
     }
 }
 
+.project[data-project="paintedgray"] {
+    grid-column: 1 / -1;
+}
+
+.project[data-project="paintedgray"] img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+
+#year-2026 {
+    margin-bottom: 30px;
+}
+
+#year-2025 {
+    padding-top: 30px;
+}
+
+#year-2026 {
+    padding-top: 0;
+}
+#year-2025,
+#year-2024,
+.about-section,
+.contact-section {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 600px;
+}

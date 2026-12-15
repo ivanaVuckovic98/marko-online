@@ -5,7 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marko Mladenović | Artist Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="translations.js" defer></script>
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -15,7 +23,7 @@
             <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu"
                 aria-expanded="false" aria-controls="main-navigation">☰</button>
             <nav class="navigation" id="main-navigation">
-                <a href="#home">Home</a>
+                
                 <a href="#portfolio">Portfolio</a>
                 <a href="#about">About</a>
                 <a href="#contact">Contact</a>
@@ -34,23 +42,42 @@
             </div>
         </aside>
         <main class="main-content">
-            <section id="home" class="home-section">
-                <div class="home-intro">
-                    <p class="home-label">ARTIST STATEMENT</p>
-                    <h2 class="home-title"></h2>
-                    <p class="home-statement"></p>
-                </div>
-            </section>
+           
             <section id="portfolio" class="portfolio-section">
                 <div class="portfolio-year" id="year-2026">
                     <h2 class="year-heading">2026</h2>
                     <div class="gallery">
+                        <article class="project" data-project="radoslobadja"
+    tabindex="0" role="button"
+    aria-label="Open Rad oslobadja gallery">
+
+    <img src="images/rad1.jpeg"
+         alt="Rad oslobadja, 2026"
+         loading="lazy">
+
+    <h3>Rad oslobadja</h3>
+    <p></p>
+
+</article>
                         <article class="project" data-project="overscroll" tabindex="0" role="button"
                             aria-label="Open Overscroll gallery">
                             <img src="images/overscroll1.jpeg" alt="Overscroll, 2026" loading="lazy">
                             <h3>Overscroll</h3>
                             <p>Performance</p>
                         </article>
+                        <article class="project" data-project="tarocco"
+    tabindex="0" role="button"
+    aria-label="Open Tarocco gallery">
+
+    <img src="images/tarocco/tarocco3.jpeg"
+         alt="Tarocco, 2026"
+         loading="lazy">
+
+    <h3>Tarocco</h3>
+    <p>Jewelry / Conceptual work</p>
+
+</article>
+
                     </div>
                 </div>
                 <div class="portfolio-year" id="year-2025">
@@ -63,18 +90,7 @@
                             <h3>Painted Gray</h3>
                             <p>Photobook</p>
                         </article>
-                        <article class="project" data-project="hangover" tabindex="0" role="button"
-                            aria-label="Open Hangover gallery">
-                            <img src="images/hangover1.jpeg" alt="Hangover, 2025" loading="lazy">
-                            <h3>Hangover</h3>
-                            <p>Performance concept</p>
-                        </article>
-                        <article class="project" data-project="overhang" tabindex="0" role="button"
-                            aria-label="Open Overhang gallery">
-                            <img src="images/overhang1.jpeg" alt="Overhang, 2025" loading="lazy">
-                            <h3>Overhang</h3>
-                            <p>Installation concept</p>
-                        </article>
+                       
                         <article class="project" data-project="severart" tabindex="0" role="button"
                             aria-label="Open Severart gallery">
                             <img src="images/severart1.jpeg" alt="Severart, 2025" loading="lazy">
@@ -88,7 +104,7 @@
                     <div class="gallery">
                         <article class="project" data-project="grill" tabindex="0" role="button"
                             aria-label="Open Grill gallery">
-                            <img src="images/grill.jpeg" alt="Grill, 2024" loading="lazy">
+                            <img src="images/grill3.png" alt="Grill, 2024" loading="lazy">
                             <h3>Grill</h3>
                             <p>Ready-made concept</p>
                         </article>
@@ -104,7 +120,7 @@
                 <h2>Contact</h2>
                 <p class="contact-intro">For collaborations and inquiries:</p>
                 <!-- Zamijeni stvarnom email adresom i Instagram profilom -->
-                <a href="mailto:artist@example.com">artist@example.com</a>
+                <a href="mailto:artist@example.com">mladenovicmarkan123@gmail.com</a>
                 <p><a class="contact-instagram" href="https://www.instagram.com/" target="_blank"
                         rel="noopener noreferrer">Instagram</a></p>
             </section>
@@ -168,8 +184,6 @@
     </div>
 </div>
 
-    <script src="translations.js"></script>
-    <script src="script.js"></script>
 </body>
 
 </html>

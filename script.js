@@ -5,21 +5,35 @@ const projects = {
     "year": 2024,
     "images": []
   },
-  "hangover": {
-    "year": 2025,
+  
+
+"tarocco": {
+    "year": 2026,
     "images": [
-      "images/hangover1.jpeg",
-      "images/hangover2.jpeg",
-      "images/hangover3.jpeg"
+        "images/tarocco/tarocco1.jpeg",
+        "images/tarocco/tarocco2.jpeg",
+        "images/tarocco/tarocco3.jpeg",
+        "images/tarocco/tarocco4.jpeg",
+        "images/tarocco/tarocco5.jpeg",
+        "images/tarocco/tarocco6.jpeg",
+        "images/tarocco/tarocco7.jpeg",
+        "images/tarocco/tarocco8.jpeg",
+        "images/tarocco/tarocco9.jpeg"
     ]
-  },
-  "overhang": {
-    "year": 2025,
+
+    
+},
+"radoslobadja": {
+    "year": 2026,
     "images": [
-      "images/overhang1.jpeg",
-      "images/overhang2.jpeg"
+        "images/rad3.jpeg",
+        "images/rad4.jpeg",
+"images/rad1.jpeg",
+        "images/rad2.jpeg"
+        
+
     ]
-  },
+},
 
   "overscroll": {
     "year": 2026,
@@ -41,7 +55,9 @@ const projects = {
   "grill": {
     "year": 2024,
     "images": [
-      "images/grill.jpeg"
+      "images/grill.jpeg",
+      "images/grill2.png",
+      "images/grill3.png"
     ]
   },
 
@@ -80,12 +96,10 @@ function renderLanguage() {
     document.documentElement.lang = currentLanguage;
     document.title = t.pageTitle;
 
-    for (const key of ["home", "portfolio", "about", "contact"]) {
+    for (const key of [ "portfolio", "about", "contact"]) {
         setText(`.navigation a[href="#${key}"]`, t.navigation[key]);
     }
-    setText(".home-label", t.home.label);
-    setText(".home-title", t.home.title);
-    setText(".home-statement", t.home.statement);
+    
     setText(".about-section h2", t.about.heading);
     document.querySelectorAll(".about-section .about-copy").forEach((el, index) => {
         el.textContent = t.about.paragraphs[index] || "";
